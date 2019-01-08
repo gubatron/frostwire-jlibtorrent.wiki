@@ -22,3 +22,10 @@ Download latest [`armeabi-v7a/libjlibtorrent.so.debug`](https://s3.amazonaws.com
 Download latest [`x86/libjlibtorrent.so`](https://s3.amazonaws.com/gubatron-jlibtorrent/release/android/x86/libjlibtorrent.so)
 
 Latest [`x86/libjlibtorrent.so.debug`](https://s3.amazonaws.com/gubatron-jlibtorrent/release/android/x86/libjlibtorrent.so.debug)
+
+
+# TODO
+ - Make a script that builds the java .jar and downloads the .so's and creates the .jars for a release.
+ - Upload the .jars to frostwire/frostwire-jlibtorrent releases
+ - Update `jlibtorrent_github_release_description` local script to not link to maven anymore
+ - Change build.gradle not to use maven anymore or somehow get maven central to work with my account 
