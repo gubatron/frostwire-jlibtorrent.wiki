@@ -25,7 +25,8 @@ Latest [`x86/libjlibtorrent.so.debug`](https://s3.amazonaws.com/gubatron-jlibtor
 
 
 # TODO
- - Make a script that builds the java .jar and downloads the .so's and creates the .jars for a release.
+ - Make a script that builds the java .jar and downloads the .so's and creates the .jars for a release. (Looks like this is handled by build.gradle tasks already)
  - Upload the .jars to frostwire/frostwire-jlibtorrent releases
  - Update `jlibtorrent_github_release_description` local script to not link to maven anymore
- - Change build.gradle not to use maven anymore or somehow get maven central to work with my account 
+ - Change build.gradle not to use maven anymore or somehow get maven central to work with my account
+ - Maybe I already have powers to upload to sonatype using the deploy tasks in build.gradle 
