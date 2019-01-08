@@ -14,3 +14,11 @@ e.g:
 `jlibtorrent-android-x86-1.2.0.16.jar` -> `lib/x86/libjlibtorrent-1.2.0.16.so`
 
 `jlibtorrent-android-arm-1.2.0.16.jar` -> `lib/armeabi-v7a/libjlibtorrent-1.2.0.16.so`
+
+Download latest [`armeabi-v7a/libjlibtorrent.so`](https://s3.amazonaws.com/gubatron-jlibtorrent/release/android/armeabi-v7a/libjlibtorrent.so)
+
+Download latest [`armeabi-v7a/libjlibtorrent.so.debug`](https://s3.amazonaws.com/gubatron-jlibtorrent/release/android/armeabi-v7a/libjlibtorrent.so.debug)
+
+Download latest [`x86/libjlibtorrent.so`](https://s3.amazonaws.com/gubatron-jlibtorrent/release/android/x86/libjlibtorrent.so)
+
+Latest [`x86/libjlibtorrent.so.debug`](https://s3.amazonaws.com/gubatron-jlibtorrent/release/android/x86/libjlibtorrent.so.debug)
