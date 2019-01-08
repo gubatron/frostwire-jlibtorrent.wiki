@@ -1,1 +1,1 @@
-Welcome to the frostwire-jlibtorrent wiki!
+See the sidebar on the right for useful notes
